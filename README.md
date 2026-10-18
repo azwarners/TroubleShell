@@ -1,5 +1,12 @@
 # TroubleShell
 
+## Feature availability at a glance
+
+**Working in the 0.2 standalone desktop release:** GTK/VTE terminal, ordered PTY output capture, current-session chat, configurable OpenAI-compatible provider, context compaction near the provider limit, redaction from local context, command suggestions with explicit Insert/Execute/Copy controls, cancellation, and TOML settings.
+
+**Not implemented in 0.2:** autonomous tool execution, persistent cross-session agent memory, Apmatia starter-agent management, or the proposed future TroubleShell-to-Ysparr middleware integration. The future middleware architecture is a direction, not a supported installation mode. For today's tested workflow, follow the Ubuntu installation and `python -m troubleshell` instructions below.
+
+
 **Two minds. One terminal. You stay in control.**
 
 TroubleShell 0.2 is a native Linux desktop terminal with an AI troubleshooting pane. It captures ordered shell output through a PTY proxy and includes that context when you submit a question. Normal turns are untrimmed; explicit compaction occurs only when the complete request approaches the provider context limit. Suggested shell commands appear as **Insert**, **Execute**, and **Copy** controls.
