@@ -1,5 +1,16 @@
 # TroubleShell
 
+## Architecture snapshot — 2026-12-06
+
+Human-controlled terminal troubleshooting assistant, independent of chat interface and agent identity. AI proposes commands; operator explicitly decides execution.
+
+**Current state:** Standalone GTK/VTE 0.2 terminal works according to repository documentation. Middleware direction is not shipped.
+
+**Direction:** Define terminal/session adapter and reconcile contributor guidance (#2); implement optional middleware/Ysparr integration (#3). Preserve ordered output, redaction, explicit execution approval and independent client support.
+
+See [ROADMAP.md](ROADMAP.md) and [GitHub Issues](https://github.com/azwarners/TroubleShell/issues). The snapshot distinguishes current capabilities from plans; it is not a release or deployment verification.
+
+
 ## Feature availability at a glance
 
 **Working in the 0.2 standalone desktop release:** GTK/VTE terminal, ordered PTY output capture, current-session chat, configurable OpenAI-compatible provider, context compaction near the provider limit, redaction from local context, command suggestions with explicit Insert/Execute/Copy controls, cancellation, and TOML settings.
